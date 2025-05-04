@@ -16,7 +16,7 @@ const Navbar = ({ darkMode, setDarkMode }) => {
 
   return (
     <nav className={`navbar ${darkMode ? "dark" : ""}`}>
-      <h1 className="logo">Shahitha Banu</h1>
+      <h1 className="logo">My Portfolio</h1>
 
       
 

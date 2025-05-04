@@ -52,6 +52,21 @@ const Projects = () => {
       link: "https://financial-das.netlify.app/"
     },
     {
+      title: "Note Taking App",
+      description: (
+        <>
+          A <b>fast and responsive note taking application</b> with advanced features.
+          <ul>
+            <li>Create, edit, and delete notes easily.</li>
+            <li>Search and filter through large lists quickly.</li>
+            <li>Optimized performance with useMemo & useCallback.</li>
+          </ul>
+          <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Python ,Mysql</p>
+        </>
+      ),
+      link: "https://github.com/shahithabanu/note-app" 
+    },    
+    {
       title: "Blog CMS",
       description: (
         <>
