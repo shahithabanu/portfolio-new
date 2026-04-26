@@ -8,7 +8,7 @@ const Footer = () => {
     <footer className="footer">
       <p>© 2025 Shahitha Banu. All Rights Reserved.</p>
       <div className="social-links">
-        <a href="https://www.linkedin.com/in/shahitha-banu-081575242/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.linkedin.com/in/shahitha-banu-a-081575242/" target="_blank" rel="noopener noreferrer">
           <FaLinkedin /> 
         </a>
         <a href="https://github.com/shahithabanu" target="_blank" rel="noopener noreferrer">

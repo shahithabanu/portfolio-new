@@ -7,14 +7,30 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "Adaptive Assessment Platform",
+      description: (
+        <>
+          A <b>dynamic assessment system</b> that adjusts difficulty based on user performance.
+          <ul>
+            <li>Integrated with <b>Kabook</b> educational platform</li>
+            <li>Real-time performance analytics dashboard</li>
+            <li>Scalable backend to handle thousands of users</li>
+            <li>Dynamic question algorithm for personalized assessments</li>
+          </ul>
+          <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Next.js, PostgreSQL, Tailwind CSS</p>
+        </>
+      ),
+      link: "#" // Replace with actual link
+    },
+    {
       title: "E-Commerce App",
       description: (
         <>
-          A clean and responsive <b>e-commerce platform</b> with a shopping cart, product pages, and checkout functionality.
+          A clean and responsive <b>e-commerce platform</b> with shopping cart functionality.
           <ul>
-            <li>Responsive UI using Bootstrap.</li>
-            <li>Add to Cart, Checkout flow, and Order summary.</li>
-            <li>Supports product filtering and dynamic routing.</li>
+            <li>Responsive UI using Bootstrap</li>
+            <li>Add to Cart, Checkout flow, and Order summary</li>
+            <li>Product filtering and dynamic routing</li>
           </ul>
           <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Redux, Bootstrap</p>
         </>
@@ -25,11 +41,11 @@ const Projects = () => {
       title: "Recipe Finder App",
       description: (
         <>
-          A <b>recipe search platform</b> where users can find and save their favorite recipes.
+          A <b>recipe search platform</b> where users can find and save recipes.
           <ul>
-            <li>Search by ingredients or dish name.</li>
-            <li>Favorites with heart icon & local storage.</li>
-            <li>Responsive grid layout for recipe cards.</li>
+            <li>Search by ingredients or dish name</li>
+            <li>Favorites with local storage</li>
+            <li>Responsive grid layout for recipe cards</li>
           </ul>
           <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Redux, CSS Modules</p>
         </>
@@ -42,9 +58,9 @@ const Projects = () => {
         <>
           An interactive <b>dashboard to track expenses and analytics</b>.
           <ul>
-            <li>Dynamic charts and graphs using Chart.js.</li>
-            <li>Light/Dark mode toggle.</li>
-            <li>User-friendly layout and navigation.</li>
+            <li>Dynamic charts using Chart.js</li>
+            <li>Light/Dark mode toggle</li>
+            <li>User-friendly layout and navigation</li>
           </ul>
           <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Chart.js, Tailwind CSS</p>
         </>
@@ -55,27 +71,26 @@ const Projects = () => {
       title: "Note Taking App",
       description: (
         <>
-          A <b>fast and responsive note taking application</b> with advanced features.
+          A <b>fast and responsive note taking application</b>.
           <ul>
-            <li>Create, edit, and delete notes easily.</li>
-            <li>Search and filter through large lists quickly.</li>
-            <li>Optimized performance with useMemo & useCallback.</li>
+            <li>Create, edit, and delete notes</li>
+            <li>Search and filter functionality</li>
+            <li>Performance optimization</li>
           </ul>
-          <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Python ,Mysql</p>
+          <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Python, MySQL</p>
         </>
       ),
-      link: "https://github.com/shahithabanu/note-app" 
-    },    
+      link: "https://github.com/shahithabanu/note-app"
+    },
     {
       title: "Blog CMS",
       description: (
         <>
-          A <b>content management platform</b> enabling role-based access for admins and editors.
+          A <b>content management platform</b> with role-based access.
           <ul>
-            <li>Super Admin: Manage editors & articles.</li>
-            <li>Editor: Add and view articles.</li>
-            <li>Guest Dashboard: View without login.</li>
-            <li>Feedback system & dynamic article loader.</li>
+            <li>Super Admin: Manage editors & articles</li>
+            <li>Editor: Add and view articles</li>
+            <li>Guest Dashboard: View without login</li>
           </ul>
           <p className="tech-stack"><strong>Tech Stack:</strong> React, JavaScript, PHP, SQL, Bootstrap</p>
         </>
@@ -86,17 +101,31 @@ const Projects = () => {
       title: "Employee Management System",
       description: (
         <>
-          A <b>role-based employee platform</b> with secure login and leave handling.
+          A <b>role-based employee platform</b> with leave management.
           <ul>
-            <li>Super Admin: Manage HRs & Employees.</li>
-            <li>HR: Oversee employee data & leaves.</li>
-            <li>Employee: Apply leaves, track status.</li>
-            <li>Optimized database and secure access.</li>
+            <li>Super Admin: Manage HRs & Employees</li>
+            <li>HR: Oversee employee data & leaves</li>
+            <li>Employee: Apply leaves, track status</li>
           </ul>
           <p className="tech-stack"><strong>Tech Stack:</strong> React, PHP, SQL, Bootstrap</p>
         </>
       ),
       link: "https://github.com/shahithabanu/admin-hr-employee-.git"
+    },
+    {
+      title: "Chatbot Integration",
+      description: (
+        <>
+          A <b>chatbot solution</b> to automate workflows.
+          <ul>
+            <li>Integrated into multiple platforms</li>
+            <li>Customizable responses</li>
+            <li>Reduced customer service queries by 40%</li>
+          </ul>
+          <p className="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Dialogflow, REST APIs</p>
+        </>
+      ),
+      link: "#" // Replace with actual link
     }
   ];
 
@@ -110,17 +139,25 @@ const Projects = () => {
           <div key={index} className="project-card">
             <h3>{project.title}</h3>
             <div className="description">{project.description}</div>
-            <a href={project.link} className="btn" target="_blank" rel="noopener noreferrer">
-              Live Demo <FaExternalLinkAlt />
+            <a 
+              href={project.link} 
+              className="btn" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              onClick={(e) => project.link === "#" ? e.preventDefault() : null}
+            >
+              {project.link === "#" ? "" : "Live Demo"} <FaExternalLinkAlt />
             </a>
           </div>
         ))}
       </div>
-      <div className="more-btn-container">
-        <button className="more-btn" onClick={() => setShowAll(!showAll)}>
-          {showAll ? "Show Less" : "More Projects"}
-        </button>
-      </div>
+      {projects.length > 3 && (
+        <div className="more-btn-container">
+          <button className="more-btn" onClick={() => setShowAll(!showAll)}>
+            {showAll ? "Show Less" : "More Projects"}
+          </button>
+        </div>
+      )}
     </section>
   );
 };

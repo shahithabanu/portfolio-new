@@ -81,6 +81,11 @@
   color: #bb86fc;
 }
 
+.role-progression {
+  font-style: italic;
+  color: #666;
+  margin: -0.5rem 0 0.5rem 0;
+}
 /* Responsive */
 @media (max-width: 768px) {
   .experience {

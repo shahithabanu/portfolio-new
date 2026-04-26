@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import "../styles/Home.css";
-import profileImg from "../assets/bg_photo.jpg"; // Make sure the image is correct
+import profileImg from "../assets/bg_photo.jpeg";
 import resume from "../assets/Resume.pdf";
 
 const Home = () => {
@@ -17,10 +17,19 @@ const Home = () => {
         <h1>
           Hi, I'm <span>Shahitha Banu</span>
         </h1>
-        <p>Frontend Developer | React Enthusiast</p>
-        <a href={resume} download>
-          <button className="btn">Download Resume</button>
-        </a>
+        <p className="subtitle">Frontend Developer | React Enthusiast</p>
+        <p className="description">
+          I build responsive, user-friendly web applications with modern technologies.
+          Passionate about creating efficient solutions with clean code.
+        </p>
+        <div className="button-group">
+          <a href={resume} download className="btn primary">
+            Download Resume
+          </a>
+          <a href="#contact" className="btn secondary">
+            Contact Me
+          </a>
+        </div>
       </motion.div>
 
       {/* Right Side: Profile Image */}
